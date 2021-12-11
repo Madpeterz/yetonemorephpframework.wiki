@@ -8,6 +8,7 @@ When loading a single if multiple results are returned the load will fail.
 
 ## Self loading
 on the construct of a object you can pass in a key value array and have the object populate from that.
+
 this should be avoided and loaded from the DB (or cache) 
 ```
 $cfg = [
