@@ -25,6 +25,7 @@ $user = new User($cfg);
 
  - [loadOnField](#) [also known as loadByField]
 "loads a object based on a fieldname and value (You should use the named version of this)
+
 example if the table has a field called username then **loadByUsername**"
 
  - [loadID](#)
