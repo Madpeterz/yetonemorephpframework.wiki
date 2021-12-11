@@ -1,6 +1,8 @@
 # Notes
 all tables MUST have a id field that is unique to that row.
+
 all tables SHOULD have Index's on unique / fields you wish to load by (i.e. username)
+
 When loading a single if multiple results are returned the load will fail.
 
 
